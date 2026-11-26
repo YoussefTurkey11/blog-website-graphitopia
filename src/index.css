@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* Tailwind v4: نخلي dark: يشتغل لما الـ <html> عليه class="dark" */
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  @apply bg-slate-50 text-slate-800 antialiased transition-colors duration-300
+    dark:bg-slate-950 dark:text-slate-200;
+}
